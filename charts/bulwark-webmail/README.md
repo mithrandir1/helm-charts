@@ -121,6 +121,7 @@ These values are rendered into a ConfigMap and injected as environment variables
 | `config.oauthIssuerUrl` | OAuth2/OIDC issuer URL for SSO (optional) | `""` |
 | `config.oauthOnly` | Hide the username/password form, SSO only (needs `oauthIssuerUrl`) | `false` |
 | `config.autoSso` | Redirect straight to the IdP, skipping the login page (needs `oauthIssuerUrl`) | `false` |
+| `config.settingsSync` | Sync user settings across browsers/devices, stored encrypted under `/app/data/settings` (needs the session secret and `persistence.data`) | `false` |
 | `config.TZ` | Container timezone | `Europe/Vienna` |
 
 ### Secrets

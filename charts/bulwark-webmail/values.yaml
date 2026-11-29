@@ -50,6 +50,9 @@ config:
   oauthOnly: false
   # Redirect straight to the identity provider, skipping the login page (requires oauthIssuerUrl)
   autoSso: false
+  # Store user settings encrypted on the server (under /app/data/settings) so they
+  # sync across browsers and devices. Requires the session secret and persistence.data.
+  settingsSync: false
   TZ: Europe/Vienna
 
 # Secret values — sensitive configuration

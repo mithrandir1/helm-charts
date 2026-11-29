@@ -20,5 +20,8 @@ data:
   AUTO_SSO_ENABLED: "true"
   {{- end }}
   {{- end }}
+  {{- if .Values.config.settingsSync }}
+  SETTINGS_SYNC_ENABLED: "true"
+  {{- end }}
   PORT: "3000"
   HOSTNAME: "0.0.0.0"

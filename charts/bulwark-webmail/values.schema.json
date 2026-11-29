@@ -141,6 +141,10 @@
           "type": "boolean",
           "description": "Redirect straight to the identity provider, skipping the login page (requires oauthIssuerUrl)"
         },
+        "settingsSync": {
+          "type": "boolean",
+          "description": "Store user settings encrypted on the server so they sync across browsers and devices (requires the session secret and persistence.data)"
+        },
         "TZ": {
           "type": "string",
           "description": "Container timezone (IANA tz database name)"
