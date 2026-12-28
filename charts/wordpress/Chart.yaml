@@ -8,8 +8,8 @@ description: |
   external MySQL/MariaDB, optional OpenID Connect login via the
   "OpenID Connect Generic Client" plugin.
 type: application
-version: 0.3.0
-appVersion: "7.1.5"
+version: 0.3.1
+appVersion: "7.2.0"
 home: https://wordpress.org
 icon: https://s.w.org/style/images/about/WordPress-logotype-wmark.png
 sources:
